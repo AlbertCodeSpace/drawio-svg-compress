@@ -1,0 +1,6 @@
+{
+  "input": "input",
+  "output": "output",
+  "strip_png_fallback": true,
+  "keep_content": false
+}
